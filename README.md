@@ -1,5 +1,8 @@
 # Coding Standards
 
+> [!CAUTION]
+> This project will no longer be updated. It has been superseded by [lukehollenback/claude-plugins](https://github.com/lukehollenback/claude-plugins), which is a much more canonical and context-efficient way to enforce standards for projects.
+
 Personal coding standards and templates for consistent, regenerable projects — especially those created with the help of AI.
 
 ## Quick Start
